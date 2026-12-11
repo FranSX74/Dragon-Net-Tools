@@ -9,7 +9,7 @@ originales o con el módem TCP de XRoar Ferpect.
 | Recibir archivos en el Dragon, enviarlos al PC o manejar el Dragon desde el PC | [DragonDrop, DragonSend y DragonR](https://github.com/FranSX74/DragonDrop) | [Versiones](https://github.com/FranSX74/DragonDrop/releases) |
 | Entrar en RetroBBS con Turbo56K, gráficos y sonido según la máquina | [RetroTerm-D64](https://github.com/FranSX74/RetroTerm-D64) | [Versiones](https://github.com/FranSX74/RetroTerm-D64/releases) |
 | Entrar en una BBS Telnet con ANSI y CP437 a 80 columnas | [DTelnet](https://github.com/FranSX74/DTelnet) | [Versiones](https://github.com/FranSX74/DTelnet/releases) |
-| Emular un Dragon con módem TCP y tarjetas de vídeo de 80 columnas | [XRoar Ferpect](https://github.com/FranSX74/XRoar_Ferpect) | [Instalación](https://github.com/FranSX74/XRoar_Ferpect#build-on-linux) |
+| Emular un Dragon con módem TCP y tarjetas de vídeo de 80 columnas | [XRoar Ferpect](https://github.com/FranSX74/XRoar_Ferpect) | [Versiones](https://github.com/FranSX74/XRoar_Ferpect/releases) · [Instalación](https://github.com/FranSX74/XRoar_Ferpect#build-on-linux) |
 
 ## Por dónde empezar
 
